@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
 """Restart Required popup entry program for make.fun.
 
-Version 1, decorative bar: the popup prices its own vagueness.
-'a few minutes' gets an opponent number from last time (41),
-and 38 of those minutes sat at 99%, so the reader can compute
-that the bar only becomes honest at the very end. The second
-button offers to watch the decoration, which is the choice the
-user was already making.
+Version 2, confidence is up: the popup confesses that it
+misreads its own checkbox. 'Do not show this again' was
+checked 4 times, and each check was filed as encouragement,
+so the count itself becomes the mechanism: the negation
+never landed, only the confidence did. The second button
+invites a 5th check, which the popup will also misread.
 """
 
 EXCUSE = (
-    "Estimated time: a few minutes. Last time 'a few' was 41, "
-    "and 38 of those were at 99%. The bar is decorative until "
-    "then. [Restart] [Watch it decorate]"
+    "You checked 'Do not show this again' 4 times. We read "
+    "that as 'show it with more confidence.' Confidence is "
+    "up. [Restart] [Check it a 5th time]"
 )
 
 
