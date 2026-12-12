@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
 """Restart Required popup entry program for make.fun.
 
-Version 2, confidence is up: the popup confesses that it
-misreads its own checkbox. 'Do not show this again' was
-checked 4 times, and each check was filed as encouragement,
-so the count itself becomes the mechanism: the negation
-never landed, only the confidence did. The second button
-invites a 5th check, which the popup will also misread.
+Version 3, Dana waits: the popup names the person who will
+pay for the restart. It is Friday at 4:58 p.m., Dana from
+Finance opens the file at 5:00, and the restart needs 6
+minutes, so the arithmetic already convicts the popup: the
+deadline belongs to Dana, not to the user. The second button
+makes the user choose Dana's wait out loud.
 """
 
 EXCUSE = (
-    "You checked 'Do not show this again' 4 times. We read "
-    "that as 'show it with more confidence.' Confidence is "
-    "up. [Restart] [Check it a 5th time]"
+    "It's Friday, 4:58 p.m. Dana from Finance opens your "
+    "file at 5:00. Restarting takes 6 minutes. [Restart] "
+    "[Let Dana wait]"
 )
 
 
